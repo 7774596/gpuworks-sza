@@ -62,3 +62,4 @@ testdata/rapid/
 /ui/src/extensions/*/
 # Their tests, copied beside the console's own (run through UI_EXTRA_TESTS).
 /ui/tests/ext-*/
+/ISSUE_220_35_ANALYSIS.md
